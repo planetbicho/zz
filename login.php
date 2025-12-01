@@ -114,7 +114,7 @@ if (isset($_SESSION['flash'])) {
 
     <h2>LOGIN</h2>
 
-    <form action="index.html" method="POST">
+    <form action="produtos.html" method="POST">
         <label>E-mail:</label>
         <input type="email" name="email" placeholder="Digite seu e-mail" required>
 
