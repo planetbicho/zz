@@ -11,7 +11,7 @@ foreach ($usuarios as $linha) {
 
     if ($email == $emailSalvo && password_verify($senha, $senhaSalva)) {
         $_SESSION["usuario"] = $email;
-        header("Location: index.html"); // página depois do login
+        header("Location: desconto.html"); // página depois do login
         exit;
     }
 }
